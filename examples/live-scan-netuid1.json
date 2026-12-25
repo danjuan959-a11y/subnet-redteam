@@ -1,0 +1,210 @@
+{
+  "netuid": 1,
+  "source": "live:wss://entrypoint-finney.opentensor.ai:443 block=9801739",
+  "n_validators": 11,
+  "n_miners": 245,
+  "concentration": {
+    "stake_hhi": 0.5918,
+    "stake_gini": 0.8122,
+    "top_validator_stake_share": 0.7578,
+    "incentive_hhi": 0.37,
+    "incentive_gini": 0.9899,
+    "top_miner_incentive_share": 0.4776
+  },
+  "findings": [
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        26,
+        30
+      ],
+      "cosine_similarity": 0.9999,
+      "min_weight_targets": 5,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        26,
+        52
+      ],
+      "cosine_similarity": 0.9999,
+      "min_weight_targets": 5,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        26,
+        138
+      ],
+      "cosine_similarity": 0.9998,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        26,
+        203
+      ],
+      "cosine_similarity": 0.9998,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        26,
+        252
+      ],
+      "cosine_similarity": 0.9991,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        30,
+        52
+      ],
+      "cosine_similarity": 1.0,
+      "min_weight_targets": 5,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        30,
+        138
+      ],
+      "cosine_similarity": 0.9999,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        30,
+        203
+      ],
+      "cosine_similarity": 0.9999,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        30,
+        252
+      ],
+      "cosine_similarity": 0.9991,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        52,
+        138
+      ],
+      "cosine_similarity": 0.9999,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        52,
+        203
+      ],
+      "cosine_similarity": 0.9999,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        52,
+        252
+      ],
+      "cosine_similarity": 0.9991,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        138,
+        203
+      ],
+      "cosine_similarity": 1.0,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        138,
+        252
+      ],
+      "cosine_similarity": 0.9994,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        203,
+        252
+      ],
+      "cosine_similarity": 0.9994,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "weight_copying_suspect",
+      "severity": "medium",
+      "validators": [
+        226,
+        253
+      ],
+      "cosine_similarity": 1.0,
+      "min_weight_targets": 4,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "validator_no_weights",
+      "severity": "medium",
+      "validator": 65,
+      "note": "Validator permit held but no weight row; check last_update / commit-reveal state."
+    },
+    {
+      "type": "validator_no_weights",
+      "severity": "medium",
+      "validator": 206,
+      "note": "Validator permit held but no weight row; check last_update / commit-reveal state."
+    },
+    {
+      "type": "stake_concentration",
+      "severity": "medium",
+      "top_validator_stake_share": 0.7578
+    }
+  ],
+  "finding_count": 19
+}

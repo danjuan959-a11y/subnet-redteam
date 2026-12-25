@@ -1,0 +1,102 @@
+{
+  "netuid": 0,
+  "source": "synthetic-sample (NOT real chain data)",
+  "n_validators": 12,
+  "n_miners": 48,
+  "concentration": {
+    "stake_hhi": 0.2604,
+    "stake_gini": 0.5025,
+    "top_validator_stake_share": 0.4796,
+    "incentive_hhi": 0.0321,
+    "incentive_gini": 0.3872,
+    "top_miner_incentive_share": 0.0785
+  },
+  "findings": [
+    {
+      "type": "weight_copying_suspect",
+      "severity": "high",
+      "validators": [
+        0,
+        11
+      ],
+      "cosine_similarity": 1.0,
+      "min_weight_targets": 48,
+      "note": "Near-identical rows can also mean honest convergence on few earning miners; corroborate with weight-set timing and bonds before accusing."
+    },
+    {
+      "type": "lazy_validator_suspect",
+      "severity": "medium",
+      "validator": 10,
+      "entropy_ratio": 1.0
+    },
+    {
+      "type": "stake_concentration",
+      "severity": "medium",
+      "top_validator_stake_share": 0.4796
+    },
+    {
+      "type": "sybil_cluster_suspect",
+      "severity": "low",
+      "miner_uids": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "shared_incentive": 0.004242,
+      "note": "Identical incentive is a weak signal; corroborate with coldkey / IP data."
+    }
+  ],
+  "finding_count": 4,
+  "health": {
+    "score": 67.2,
+    "grade": "C",
+    "components": {
+      "concentration": {
+        "score": 61.7,
+        "inputs": {
+          "worst_hhi": 0.2604,
+          "stake_hhi": 0.2604,
+          "incentive_hhi": 0.0321,
+          "top_validator_stake_share": 0.4796
+        },
+        "weight": 0.3
+      },
+      "weight_copying": {
+        "score": 65.0,
+        "inputs": {
+          "pairs_flagged": 1,
+          "high_severity": 1
+        },
+        "weight": 0.25
+      },
+      "lazy_validators": {
+        "score": 83.3,
+        "inputs": {
+          "lazy_validators": 1,
+          "n_validators": 12
+        },
+        "weight": 0.15
+      },
+      "sybil_clusters": {
+        "score": 63.0,
+        "inputs": {
+          "clusters": 1,
+          "miners_in_clusters": 6
+        },
+        "weight": 0.15
+      },
+      "participation": {
+        "score": 70.0,
+        "inputs": {
+          "validators_no_weights": 0,
+          "mean_lazy_entropy_excess": 0.02
+        },
+        "weight": 0.15
+      }
+    },
+    "note": "Triage signal from one snapshot, not a verdict; see README for formula and limits."
+  }
+}
