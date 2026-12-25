@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnet-redteam"
+version = "0.2.0"
+description = "Red-team Bittensor subnet incentive mechanisms: adversarial agent simulation + metagraph anomaly scanning. Zero required dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["bittensor", "subnet", "yuma-consensus", "incentive-design",
+            "red-team", "sybil", "collusion", "weight-copying"]
+
+[project.optional-dependencies]
+live = ["bittensor"]
+
+[project.scripts]
+redteam = "subnet_redteam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
