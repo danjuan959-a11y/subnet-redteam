@@ -48,5 +48,9 @@ community to prioritise the attack library.
   convergence reported at medium severity with a corroboration
   note (not an accusation). Captured in
   `examples/live-scan-netuid1.json`.
-- Zero required dependencies; 7 tests, no pytest needed; CI gates
+- Health score + single-file HTML dashboard (`report --sample --html`:
+  sample health 67.2/100, grade C, five auditable components) and a free
+  Taoswap public-API backup source with automatic RPC degradation
+  (`--source auto/rpc/taoswap`, source labelled in every output).
+- Zero required dependencies; 11 tests, no pytest needed; CI gates
   via `--fail-above` / `--fail-on` exit codes.

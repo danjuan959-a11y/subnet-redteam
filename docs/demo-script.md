@@ -22,6 +22,9 @@ problem. Show `--markdown` report generation for sharing with a team.
 ## 1:10–1:50 — Metagraph scan
 Run: `redteam scan --sample` then `redteam scan --netuid 1`
 (live, free public RPC, verified 2026-12-26 on SDK 11.3.17; if network is slow, show `examples/live-scan-netuid1.json` instead).
+Then run: `redteam report --sample --html report.html` and open it —
+health score 67.2/100 (grade C) with five auditable components,
+single-file HTML, no external assets, source labeled on top.
 VO: same four patterns, detected on real metagraph data —
 cosine-similarity weight-copy detection, entropy-based lazy
 validator detection, concentration metrics. Note honestly that the
@@ -29,7 +32,7 @@ bundled sample is synthetic with planted anomalies.
 
 ## 1:50–2:15 — Developer experience
 Show: zero dependencies, `pip install .`, library API, CI gate
-one-liner (`assert max attacker share < 0.10`), test suite passing.
+one-liner (`assert max attacker share < 0.10`), test suite passing (`python3 tests/test_redteam.py`, 11 tests, no pytest needed).
 
 ## 2:15–2:30 — Close
 VO: "Subnet Red-Team Toolkit: stress-test the mechanism before
